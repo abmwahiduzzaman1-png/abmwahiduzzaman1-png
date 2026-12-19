@@ -86,5 +86,5 @@ software; it is not employer code or employer data.
 ## Contact
 
 - LinkedIn: [a-b-m-wahiduzzaman](https://www.linkedin.com/in/a-b-m-wahiduzzaman-7b048b173/)
-- Engineering portfolio: [interactive portfolio](https://1drv.ms/u/c/2f234cea5e08eadd/IQBjpkVIUoyiTZWhLexk6FZEAZb0KYfSPpteFFFbRJbnQ1A)
+- Engineering portfolio: [interactive portfolio](https://abmwahiduzzaman1-png.github.io/engineering-portfolio/) ([repository](https://github.com/abmwahiduzzaman1-png/engineering-portfolio))
 - Email: abm.wahiduzzaman1@gmail.com
